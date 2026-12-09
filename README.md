@@ -33,34 +33,36 @@
 
 ```python
 from dataclasses import dataclass, field
-
-
 @dataclass
-class Kaviarasan:
-    name: str = "Kaviarasan P"
-    location: str = "Pondicherry, India 🇮🇳"
-    degree: str = "B.Tech Information Technology (2022 - 2026)"
-    role: str = "Aspiring Generative AI Engineer"
-    stack: list[str] = field(default_factory=lambda: [
-        "Python", "TensorFlow", "Keras", "OpenCV",
-        "scikit-learn", "LangChain", "PyQt6", "SQL",
-    ])
-    currently_learning: list[str] = field(default_factory=lambda: [
-        "RAG Pipelines", "AI Agents",
-        "Tool / Function Calling", "LLM Applications",
-    ])
-    fun_fact: str = (
-        "I built my own voice assistant, H.O.N.E.Y., "
-        "and a CNN that spots drowsy drivers in real time"
-    )
+class KaviarasanP:
+    def __init__(self):
+        self.name = "Kaviarasan P"
+        self.role = "Generative AI & Machine Learning Engineer"
+        self.location = "Pondicherry, India"
+        self.degree = "B.Tech - Information Technology"
+        self.college = "RAAK College of Engineering and Technology"
+        self.graduation_year = "2022 - 2026"
+        self.stack = [
+            "Python", "TensorFlow", "Keras", "PyTorch",
+            "Scikit-learn", "OpenCV", "LangChain", "SQL"
+        ]
+        self.currentlyLearning = [
+            "Generative AI & LLM Pipelines",
+            "RAG & AI Agent Workflows",
+            "Deep Learning & Computer Vision"
+        ]
+        self.funFact = (
+            "Built H.O.N.E.Y., a modular voice-enabled desktop AI assistant "
+            "with wake-word detection, permission control, and Spotify automation."
+        )
 
     def motto(self) -> str:
-        return "Build it modular. Ship it production-ready."
+        return "Building scalable, production-oriented AI and Computer Vision solutions."
 
 
 if __name__ == "__main__":
-    me = Kaviarasan()
-    print(me.name, "-", me.role)
+    me = KaviarasanP()
+    print(f"{me.name} - {me.role}")
     print(me.motto())
 ```
 
